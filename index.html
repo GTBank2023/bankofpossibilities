@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bank of Possibilities</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- INTRO -->
+    <div class="screen active" id="intro">
+
+        <p class="eyebrow">BANK OF POSSIBILITIES</p>
+
+        <h1>
+            What are you<br>
+            making possible?
+        </h1>
+
+        <p>
+            Tell Money where you're headed.
+        </p>
+
+        <button onclick="start()">
+            Explore Possibilities →
+        </button>
+
+    </div>
+
+
+    <!-- POSSIBILITIES -->
+    <div class="screen" id="possibilities">
+
+        <p class="eyebrow">TELL MONEY</p>
+
+        <h2>
+            What are you making possible?
+        </h2>
+
+        <p>
+            Choose something you're thinking about.
+        </p>
+
+        <div
+            class="possibility-grid"
+            id="possibilityChoices">
+        </div>
+
+    </div>
+
+
+    <!-- EXPLORATION -->
+    <div class="screen" id="explore">
+
+        <p class="eyebrow" id="exploreLabel"></p>
+
+        <h2 id="exploreTitle"></h2>
+
+        <p id="exploreDescription"></p>
+
+        <div class="money-message" id="moneyMessage"></div>
+
+        <div class="explore-box">
+
+            <div
+                class="explore-question"
+                id="exploreQuestion">
+            </div>
+
+            <div
+                class="explore-options"
+                id="exploreOptions">
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RESULT -->
+    <div class="screen" id="result">
+
+        <p class="eyebrow">MONEY SAYS</p>
+
+        <h2>
+            You said you wanted to...
+        </h2>
+
+        <div
+            class="possibility-name"
+            id="possibilityName">
+        </div>
+
+        <p id="resultIntro"></p>
+
+        <div
+            class="money-result-message"
+            id="resultMessage">
+        </div>
+
+
+        <div class="result-grid">
+
+            <!-- TOOL -->
+            <div class="insight-card">
+
+                <span class="card-number">01</span>
+
+                <h3>Tool</h3>
+
+                <p id="tool"></p>
+
+                <a
+                    id="toolLink"
+                    class="small-button"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Explore Tool →
+                </a>
+
+            </div>
+
+
+            <!-- BANKING SOLUTION -->
+            <div class="insight-card">
+
+                <span class="card-number">02</span>
+
+                <h3>Banking Solution</h3>
+
+                <p id="product"></p>
+
+                <a
+                    id="productLink"
+                    class="small-button"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Discover →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <button onclick="restart()">
+            Explore Another Possibility →
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
